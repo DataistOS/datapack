@@ -5,7 +5,7 @@ homepage: datapack
 description: "Datapack is an official tool for managing, installing, uninstalling, and updating DataistOS software packages."
 issue_tracker: https://github.com/DataistOS/datapack/issues
 documentation: https://dpic.dataist.ir/heuristic/_source/category/tools/datapack.html
-version: 0.6.1+1
+version: 0.6.2+1
 
 # Environment
 environment:
@@ -39,9 +39,6 @@ dependencies:
   # Device & System Info
   package_info_plus: ^9.0.1
   path_provider: ^2.1.5
-
-  # Desktop Integration (System Tray & Window Management)
-  tray_manager: ^0.5.3
 
 # Development Dependencies
 dev_dependencies:

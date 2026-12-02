@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.2] - 2026-12-02
+
+### Added
+- Added `CONTRIBUTING.md` with basic setup, code quality checks, and issue reporting guidelines.
+- Added `LICENSE` file to the project root.
+
+### Changed
+- Removed `tray_manager` from `pubspec.yaml` and `pubspec.lock`, updated generated platform plugin files, and simplified `TrayService` to avoid Linux tray instability.
+- Updated project version metadata (`VERSION`) to `0.6.2`.
+
 ## [0.6.1] - 2026-11-25
 
 ### Added
